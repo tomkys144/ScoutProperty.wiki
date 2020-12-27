@@ -1,9 +1,9 @@
 Oblast pro zprávu uživatelů
 
-1. [login](https://github.com/tomkys144/ScoutProperty/wiki/User/_edit#login)
-2. [logout](https://github.com/tomkys144/ScoutProperty/wiki/User/_edit#logout)
-3. [getRoles](https://github.com/tomkys144/ScoutProperty/wiki/User/_edit#getRoles)
-4. [switchRoles](https://github.com/tomkys144/ScoutProperty/wiki/User/_edit#switchRoles)
+1. [login](https://github.com/tomkys144/ScoutProperty/wiki/User/#login)
+2. [logout](https://github.com/tomkys144/ScoutProperty/wiki/User/#logout)
+3. [getRoles](https://github.com/tomkys144/ScoutProperty/wiki/User/#getRoles)
+4. [switchRoles](https://github.com/tomkys144/ScoutProperty/wiki/User/#switchRoles)
 
 ## login
 ```php
